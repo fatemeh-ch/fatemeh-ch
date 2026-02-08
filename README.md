@@ -34,8 +34,8 @@
 
 ## 🚀 Featured Project
 ### 🌟 Frontend UI Sample
-🔗 **Repository:** https://github.com/fatemeh-code-official/Frontend-ui-sample  
-🌐 **Live Demo:** [https://fatemeh-code-official.github.io/Frontend-ui-sample/](https://fatemeh-code-official.github.io/Insta-UI-sample/)
+🔗 **Repository:** https://github.com/fatemeh-ch/Insta-UI-sample/
+🌐 **Live Demo:** [https://fatemeh-ch.github.io/Insta-UI-sample/](https://fatemeh-ch.github.io/Insta-UI-sample/)
 
 A clean **social feed UI playground** built for learning and experimentation.
 
