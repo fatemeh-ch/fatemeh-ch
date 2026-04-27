@@ -46,7 +46,7 @@ A clean **social feed UI playground** built for learning and experimentation.
 
 ## 📊 GitHub Activity
 
-![Fatemeh's GitHub stats](https://github-readme-stats.vercel.app/api?username=fatemeh-chl&show_icons=true&theme=tokyonight)
+![Fatemeh's GitHub stats](https://github-readme-stats.vercel.app/api?username=fatemeh-ch&show_icons=true&theme=tokyonight)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=fatemeh-ch&layout=compact&theme=tokyonight)
 
