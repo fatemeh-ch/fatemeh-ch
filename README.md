@@ -1,66 +1,67 @@
 # 👋 Hi, I'm Fatemeh
 
-💼 **Computer Engineering Student**  
-🚀 Aspiring **Back‑End Developer (Python)** with solid **Front‑End fundamentals**  
-📈 Currently focused on *consistent progress, clean code, and real projects*
+🧑‍💻 **Computer Engineering Student | Learning Python & Django**  
+📚 **Actively learning back‑end development**  
+🎯 *Fundamentals first. Real projects. Steady growth.*
 
 ---
 
-## 🧠 About Me
-- Passionate about building things that actually work (not just tutorials)
-- Learning by **doing**, breaking stuff, and fixing it properly
-- Strong believer in fundamentals before frameworks
-- Comfortable working solo and improving step‑by‑step
+## 🛠️ Tech I'm Exploring
 
-> *No shortcuts. No fluff. Just steady growth.*
-
----
-
-## 🛠 Tech Stack
-**Languages & Core**  
-- Python (practicing)
-- Django (learning phase)
-- HTML5 | CSS3  
-
-**Tools & Workflow**  
-- Git & GitHub  
-- SQLite3
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ---
 
-## 🚀 Featured Project
-### 🌟 Frontend UI Sample
-🔗 **Repository:** https://github.com/fatemeh-ch/Insta-UI-sample/
-🌐 **Live Demo:** [https://fatemeh-ch.github.io/Insta-UI-sample/](https://fatemeh-ch.github.io/Insta-UI-sample/)
+## 🚀 Projects I've Built While Learning
 
-A clean **social feed UI playground** built for learning and experimentation.
+### 🛒 Booksin-Blog — Full‑Stack Django Application
 
-**What this project shows:**
-- Responsive layouts with Flexbox & Grid
-- Structured HTML & readable CSS
-- Attention to UI spacing and consistency
+> A scalable, multi‑app Django project combining a **dynamic book catalog**
+> and a **fully‑featured blog system**.
 
-**Tech used:** HTML, CSS (Flexbox, Grid)
+**What I practiced here:**
+- 🔐 Authentication (Register/Login/Logout) with CAPTCHA
+- ✍️ Blog with categories, tags, author pages, search, and pagination
+- 💬 Comment system with admin moderation
+- 🧠 ORM‑based filtering & dynamic rendering from database
+- 📈 SEO‑friendly structure (sitemap.xml, robots.txt)
+- 🎨 Rich text editor (Summernote), Font Awesome, Google Fonts
 
----
+**Tech used for learning:** `Python 3` `Django 4.2` `SQLite3` `HTML5` `CSS3`
 
-## 📊 GitHub Activity
-
-![Fatemeh's GitHub stats](https://github-readme-stats.vercel.app/api?username=fatemeh-ch&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=fatemeh-ch&layout=compact&theme=tokyonight)
+🔗 **[View Repository →](https://github.com/fatemeh-ch/Booksin-Blog)**
 
 ---
 
-## 🎯 Current Focus
-- Writing cleaner Python code
-- Strengthening backend fundamentals
-- Building small but complete projects
-- Improving Git & project structure
+### 📱 Insta-UI-sample — Responsive Frontend UI
+
+> An educational, multi‑page, social‑feed interface built with **pure HTML & CSS**.
+
+**What I practiced here:**
+- 📱 Fully responsive design (Flexbox + Grid)
+- 📄 Dedicated pages for Home, Explore, Reels, Messages, Login/Signup
+- 🏷️ Two tagged versions (`v1.0` stable, `v2.0` redesigned)
+- 🚫 No frameworks, no JavaScript — pure fundamentals
+
+**Tech used for learning:** `HTML5` `CSS3 (Flexbox, Grid)`
+
+🔗 **[View Repository →](https://github.com/fatemeh-ch/Insta-UI-sample/)**  
+🌐 **[Live Demo →](https://fatemeh-ch.github.io/Insta-UI-sample/)**
 
 ---
 
-⭐ If you find something useful here, feel free to star a repo — it genuinely helps.
 
-Thanks for stopping by ✨
+## 🎯 What I'm Working On Now
 
+- 🧱 Strengthening backend fundamentals
+- 🧪 Learning Django
+- 📐 Improving code readability and project structure
+
+---
+
+Thanks for stopping by! ✨
